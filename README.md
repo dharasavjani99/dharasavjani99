@@ -153,6 +153,13 @@ I regularly practice data structures and algorithms to strengthen my logical thi
 
 ---
 
+## 🏆 Competitive Programming
+
+- **LeetCode:** [View Profile](https://leetcode.com/u/dharasavjani99/)
+- **Codeforces:** [View Profile](https://codeforces.com/profile/Dhara2008)
+- **CodeChef:** [View Profile](https://www.codechef.com/users/dhara2008)
+
+---
 
 ## 🤝 Let's Connect
 
