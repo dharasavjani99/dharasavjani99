@@ -137,16 +137,16 @@ I regularly practice data structures and algorithms to strengthen my logical thi
 ## 🛠️ Technical Skills
 
 ### Programming Languages
-`C` `C++` `Python` `JavaScript`
+`C` `C++` `Python` `JavaScript` 
 
 ### Web Development
 `HTML` `CSS` `JavaScript` `React`
 
 ### AI, ML & Computer Vision
-`OpenCV` `MediaPipe` `NumPy` `Scikit-learn`
+`OpenCV` `MediaPipe` `NumPy` `Scikit-learn` `Pandas` `Matpltlib` `Image-Processing`   
 
 ### Backend & Databases
-`FastAPI` `PostgreSQL` `SQLAlchemy`
+`FastAPI` `PostgreSQL` `SQLAlchemy` 
 
 ### Tools & Technologies
 `Git` `GitHub` `VS Code` `Docker` `Vite`
