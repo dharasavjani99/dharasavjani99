@@ -8,9 +8,8 @@ I'm continuously learning, experimenting with new technologies, and developing p
 
 ---
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=6A5ACD&center=true&vCenter=true&width=700&lines=Building+cool+stuff+with+code.;Breaking+it,+fixing+it,+learning+daily+🚀;Exploring+AI+%7C+ML+%7C+DSA.;Always+curious,+always+coding." alt="Typing SVG" />
-</div>
+<img align="right" alt="Coding" width="320"
+src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
 ---
 
