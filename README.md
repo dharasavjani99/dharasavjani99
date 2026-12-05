@@ -144,13 +144,6 @@ I regularly practice data structures and algorithms to strengthen my logical thi
 
 ---
 
-## 🎓 Workshops & Certifications
-
-- **Pixels and Perception Workshop** – IEEE Club  
-  Hands-on exploration of computer vision, OpenCV, MediaPipe, and gesture-based applications.
-
----
-
 ## 🌱 Currently Exploring
 
 - Strengthening Data Structures and Algorithms.
@@ -164,9 +157,8 @@ I regularly practice data structures and algorithms to strengthen my logical thi
 
 I believe consistent learning and practical implementation are important parts of becoming a better developer.
 
-<!--START_SECTION:CONTRIBUTION_GRAPH-->
-<!-- Replace this section with your automatically generated monthly contribution graph. -->
-<!--END_SECTION:CONTRIBUTION_GRAPH-->
+<!-- BEGIN ACTIVITY-GRAPH -->
+<!-- END ACTIVITY-GRAPH -->
 
 ---
 
@@ -175,7 +167,7 @@ I believe consistent learning and practical implementation are important parts o
 I'm interested in connecting with fellow developers, learning from new experiences, and collaborating on interesting technical projects.
 
 - **GitHub:** [@dharasavjani99](https://github.com/dharasavjani99)
-- **LinkedIn:** (https://www.linkedin.com/in/dhara-savjani-26450a3a2/)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/dhara-savjani-26450a3a2/)
 
 ---
 
