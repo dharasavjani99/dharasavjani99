@@ -1,20 +1,19 @@
-<table>
-  <tr>
-    <td>
-      <h1>Hi, I'm Dhara Savjani 👋</h1>
-      <h3>B.Tech CSE Student | Software Developer | AI & ML Enthusiast</h3>
-    </td>
-    <td>
-      <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="220" alt="Coding animation"/>
-    </td>
-  </tr>
-</table>
+<h1 align="center">Hi, I'm Dhara Savjani 👋</h1>
 
----
+<h3 align="center">
+  B.Tech CSE Student | Software Developer | AI & ML Enthusiast
+</h3>
 
-I enjoy building practical applications, exploring emerging technologies, and solving real-world problems through programming. My interests include software development, artificial intelligence, machine learning, computer vision, and data structures and algorithms.
+<p align="center">
+  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"
+       width="220"
+       alt="Coding animation"/>
+</p>
 
-I'm continuously learning, experimenting with new technologies, and developing projects that strengthen my technical and problem-solving skills.
+<p align="center">
+  I enjoy building practical applications, exploring emerging technologies,
+  and solving real-world problems through programming.
+</p>
 
 ---
 
