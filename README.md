@@ -8,9 +8,17 @@ I'm continuously learning, experimenting with new technologies, and developing p
 
 ---
 
-<p align="right">
-  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="220" alt="Coding animation"/>
-</p>
+<table>
+  <tr>
+    <td>
+      <h1>Hi, I'm Dhara Savjani 👋</h1>
+      <h3>B.Tech CSE Student | Software Developer | AI & ML Enthusiast</h3>
+    </td>
+    <td>
+      <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="220" alt="Coding animation"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
