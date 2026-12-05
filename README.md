@@ -1,130 +1,184 @@
-<div align="center">
+# Hi, I'm Dhara Savjani 👋
 
-# Hi 👋, I'm Dhara Savjani
+### B.Tech Computer Science & Engineering Student | Software Developer | AI & ML Enthusiast
 
-### 💻 B.Tech CSE Student | AI & ML Enthusiast | Passionate Learner
+I enjoy building practical applications, exploring emerging technologies, and solving real-world problems through programming. My interests include software development, artificial intelligence, machine learning, computer vision, and data structures and algorithms.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=6A5ACD&center=true&vCenter=true&width=700&lines=Building+cool+stuff+with+code.;Breaking+it,+fixing+it,+learning+daily+🚀;Exploring+AI+%7C+ML+%7C+DSA.;Always+curious,+always+coding." alt="Typing SVG" />
-
-</div>
+I'm continuously learning, experimenting with new technologies, and developing projects that strengthen my technical and problem-solving skills.
 
 ---
 
-### 🌐 Connect with Me
+## 🚀 Featured Projects
 
-<p align="center">
-<a href="https://www.linkedin.com/in/dhara-savjani-26450a3a2" target="_blank">
-<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
-</a>
+A selection of my projects focused on software development, artificial intelligence, computer vision, and problem-solving.
 
-<a href="mailto:dharasavjani99@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
-</a>
+### 1. SAR Highway Flood Monitor | Seva First Innovation – PS000215
 
+A local-first decision-support prototype that uses Synthetic Aperture Radar (SAR) data for potential water detection and highway exposure assessment.
 
-<br clear="right"/>
-<a href="https://github.com/dharasavjani99">
-<img src="https://skillicons.dev/icons?i=github" height="45"/>
+**Technologies:** Python, FastAPI, React, TypeScript, Leaflet, HDF5, GeoTIFF, GeoJSON
 
-## 👩‍💻 About Me
+**Key Features:**
+- NISAR satellite data integration and metadata inspection.
+- SAR image processing and adaptive water candidate detection.
+- Geospatial visualization and highway overlays.
+- GeoTIFF and GeoJSON exports.
+- PDF screening bulletin generation.
 
-<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+[🔗 View Repository](https://github.com/dharasavjani99/Seva_First_Innovation_PS215)
 
-- 🎓 **Second-Year B.Tech CSE Student** at **Institute of Technology, Nirma University**
-- 🌱 Currently learning **Data Structures & Algorithms, Object-Oriented Programming, and Machine Learning Fundamentals**
-- 💡 Interested in **Artificial Intelligence, Machine Learning, and Software Development**
-- 💻 I enjoy building projects, experimenting with new technologies, and improving my problem-solving skills.
-- 🚀 My goal is to become a skilled Software Engineer while contributing to open-source projects.
-- ⚡ **Fun Fact:** I enjoy turning bugs into lessons. Every error is just another puzzle waiting to be solved.
+### 2. UPI Fraud Shield | DRUNIX Hackathon
 
+An explainable UPI transaction risk assessment platform that evaluates transaction risk, generates fraud alerts, and provides dashboards for users and administrators.
 
-## 🛠️ Tech Stack
+**Technologies:** React, JavaScript, Python, FastAPI, PostgreSQL, Scikit-learn, Docker
 
-### 👨‍💻 Languages
+**Key Features:**
+- Machine learning-based transaction risk scoring.
+- Explainable fraud detection with factor-wise scoring.
+- User and admin dashboards.
+- JWT authentication and role-based access.
+- Transaction history, alerts, and analytics.
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,html,css,javascript,mysql" />
-</p>
+[🔗 View Repository](https://github.com/dharasavjani99/Drunix_Fraud_Detection)
 
-### ⚙️ Frameworks & Libraries
+### 3. Pixels and Perception | Computer Vision Workshop
 
-<p>
-<img src="https://skillicons.dev/icons?i=angular,jquery" />
-</p>
+A collection of Python-based computer vision applications developed during the IEEE Club workshop, exploring real-time hand tracking, gesture recognition, face tracking, and interactive computer vision.
 
-### 🧰 Tools & Platforms
+**Technologies:** Python, OpenCV, MediaPipe, NumPy
 
-<p>
-<img src="https://skillicons.dev/icons?i=github,vscode" />
-</p>
+**Key Features:**
+- Hand gesture recognition and configurable actions.
+- Virtual painting using hand movements.
+- Mouse control using eye and finger tracking.
+- Virtual object manipulation through gestures.
+- Hand-controlled system volume adjustment.
 
-### 💻 Operating System
+[🔗 View Repository](https://github.com/dharasavjani99/pixels-and-perception-workshop)
 
-<p>
-<img src="https://skillicons.dev/icons?i=windows" />
-</p>
+### 4. E-Waste Management System
 
-## 📚 Currently Learning
+A C++ console-based application that classifies electronic waste and generates suitable recovery plans based on product damage and component conditions.
 
-- 📖 Data Structures & Algorithms (DSA)
-- 🧩 Object-Oriented Programming (OOP)
-- 🤖 Machine Learning Fundamentals
-- 🌐 Modern Web Development
-- 🚀 Open Source Contributions
+**Technologies:** C++, Object-Oriented Programming, STL, File Handling
 
-## 📊 GitHub Stats
+**Key Features:**
+- Electronic product and component management.
+- Reuse, repair, donation, resale, and recycling classification.
+- Component recovery value estimation.
+- Hazardous component identification.
+- CSV data storage and automated TXT report generation.
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=dharasavjani99&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dharasavjani99&layout=compact&theme=tokyonight"/>
-</p>
+[🔗 View Repository](https://github.com/dharasavjani99/Ewaste_managment_system)
 
-## 🔥 GitHub Streak
+### 5. Lossless File Compression | Huffman Coding
 
-<p align="center">
+A C++ implementation of Huffman Coding that compresses and decompresses text and files without losing information.
 
-<img src="https://streak-stats.demolab.com?user=dharasavjani99&theme=tokyonight&hide_border=true"/>
+**Technologies:** C++, Data Structures, Greedy Algorithms, Binary Trees, File Handling
 
-</p>
+**Key Features:**
+- Character frequency calculation.
+- Huffman tree construction and binary code generation.
+- Binary file compression.
+- File decompression and reconstruction.
+- Compression ratio and space-saving statistics.
 
-## 📈 Contribution Graph
+[🔗 View Repository](https://github.com/dharasavjani99/Lossless_file_compression)
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dharasavjani99&theme=react-dark&hide_border=true"/>
-</p>
+---
 
+## 💻 More Projects & Experiments
 
-## 💻 Coding Profiles
+Apart from my featured projects, I also work on smaller applications, academic implementations, and programming experiments.
 
-<p align="center">
+| Project | Description | Language |
+|---|---|---|
+| [Data Analysis & Heart Disease Prediction](https://github.com/dharasavjani99/Data-Analysis-and-Heart-Disease-Prediction) | Data analysis and predictive modeling | Python |
+| [ResQTech – Disaster Management](https://github.com/dharasavjani99/SIH_ResQTech---Disaster_Management_Website) | Disaster management web application | HTML |
+| [HouseOfHeels](https://github.com/dharasavjani99/HouseOfHeels) | Web development project | HTML |
+| [Sound Memory Game](https://github.com/dharasavjani99/Sound_Memory_Game) | Interactive memory game | JavaScript |
+| [Minesweeper Game](https://github.com/dharasavjani99/MineSweeper-Game) | Classic Minesweeper implementation | C |
+| [Bus Reservation Simulation](https://github.com/dharasavjani99/Bus_Reservation_Simulation) | Bus reservation simulation | C |
 
-<a href="https://codeforces.com/profile/Dhara2008">
-<img src="https://img.shields.io/badge/Codeforces-Visit_Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
-</a>
+---
 
-<a href="https://github.com/dharasavjani99">
-<img src="https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+## 📚 Academic Work & Coursework
 
-<a href="https://www.linkedin.com/in/dhara-savjani-26450a3a2">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+I also explore programming concepts through academic assignments and practical implementations.
 
-</p>
+- **Object-Oriented Programming:** Classes, objects, inheritance, polymorphism, abstraction, and file handling.
+- **Data Structures & Algorithms:** Sorting, searching, linked lists, trees, and algorithmic problem-solving.
+- **Database Management:** Database concepts, SQL, and data organization.
+- **Programming Fundamentals:** C, C++, Python, and JavaScript implementations.
 
+---
 
+## 🧠 Problem Solving & DSA
 
-## 💭 Quote
+I regularly practice data structures and algorithms to strengthen my logical thinking and problem-solving abilities.
 
-> **"Consistency beats intensity. Small improvements every day lead to remarkable results."**
-<div align="center">
+**Primary Language:** C++
 
-### ⭐ Thanks for visiting my profile!
+[🔗 LeetCode Problem Solutions](https://github.com/dharasavjani99/Leetcode_Problem_Solutions)
 
-*"Building today. Learning forever."*
+---
 
-</div>
+## 🛠️ Technical Skills
 
+### Programming Languages
+`C` `C++` `Python` `JavaScript`
 
-</a>
-</p>
+### Web Development
+`HTML` `CSS` `JavaScript` `React`
+
+### AI, ML & Computer Vision
+`OpenCV` `MediaPipe` `NumPy` `Scikit-learn`
+
+### Backend & Databases
+`FastAPI` `PostgreSQL` `SQLAlchemy`
+
+### Tools & Technologies
+`Git` `GitHub` `VS Code` `Docker` `Vite`
+
+---
+
+## 🎓 Workshops & Certifications
+
+- **Pixels and Perception Workshop** – IEEE Club  
+  Hands-on exploration of computer vision, OpenCV, MediaPipe, and gesture-based applications.
+
+---
+
+## 🌱 Currently Exploring
+
+- Strengthening Data Structures and Algorithms.
+- Exploring Machine Learning and Computer Vision.
+- Building practical full-stack applications.
+- Improving software development and system design skills.
+
+---
+
+## 📊 My GitHub Contributions
+
+I believe consistent learning and practical implementation are important parts of becoming a better developer.
+
+<!--START_SECTION:CONTRIBUTION_GRAPH-->
+<!-- Replace this section with your automatically generated monthly contribution graph. -->
+<!--END_SECTION:CONTRIBUTION_GRAPH-->
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with fellow developers, learning from new experiences, and collaborating on interesting technical projects.
+
+- **GitHub:** [@dharasavjani99](https://github.com/dharasavjani99)
+- **LinkedIn:** (https://www.linkedin.com/in/dhara-savjani-26450a3a2/)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+*Always learning. Always building. Always exploring.*
