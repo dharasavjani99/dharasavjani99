@@ -8,6 +8,12 @@ I'm continuously learning, experimenting with new technologies, and developing p
 
 ---
 
+<p align="center">
+  <img src="YOUR_EXISTING_GIF_URL" width="400" alt="Animated portfolio banner">
+</p>
+
+---
+
 ## 🚀 Featured Projects
 
 A selection of my projects focused on software development, artificial intelligence, computer vision, and problem-solving.
