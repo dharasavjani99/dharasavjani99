@@ -1,13 +1,3 @@
-# Hi, I'm Dhara Savjani 👋
-
-### B.Tech Computer Science & Engineering Student | Software Developer | AI & ML Enthusiast
-
-I enjoy building practical applications, exploring emerging technologies, and solving real-world problems through programming. My interests include software development, artificial intelligence, machine learning, computer vision, and data structures and algorithms.
-
-I'm continuously learning, experimenting with new technologies, and developing projects that strengthen my technical and problem-solving skills.
-
----
-
 <table>
   <tr>
     <td>
@@ -19,6 +9,12 @@ I'm continuously learning, experimenting with new technologies, and developing p
     </td>
   </tr>
 </table>
+
+---
+
+I enjoy building practical applications, exploring emerging technologies, and solving real-world problems through programming. My interests include software development, artificial intelligence, machine learning, computer vision, and data structures and algorithms.
+
+I'm continuously learning, experimenting with new technologies, and developing projects that strengthen my technical and problem-solving skills.
 
 ---
 
