@@ -8,8 +8,13 @@ I'm continuously learning, experimenting with new technologies, and developing p
 
 ---
 
-<img align="right" alt="Coding" width="320"
-src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+<div align="center">
+  <img
+    src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"
+    alt="Coding animation"
+    width="280"
+  />
+</div>
 
 ---
 
